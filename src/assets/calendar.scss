@@ -1,4 +1,4 @@
-.monthselect, .yearselect {
+.daterangepicker .monthselect, .daterangepicker .yearselect {
   font-size: 12px;
   padding: 1px;
   height: auto;
@@ -7,6 +7,6 @@
   width: calc(50% - 1rem);
 }
 
-.monthselect {
+.daterangepicker .monthselect {
   margin-right: 1rem;
 }
